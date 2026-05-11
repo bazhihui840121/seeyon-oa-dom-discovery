@@ -1,0 +1,4 @@
+interface:
+  display_name: "致远 OA DOM 识别"
+  short_description: "识别并稳定致远 OA 表单的 DOM 元素定位方式。"
+  default_prompt: "使用这个 skill 检查致远 OA 页面，识别可靠 DOM 元素，并为自动化记录稳定选择器。"
